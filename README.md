@@ -22,9 +22,9 @@
 
 ## 协作方式
 
-- 默认分支 `main`；改动走 PR、至少 1 人 review —— 这是团队约定
-- 分支保护暂时无法启用：私有仓库的 branch protection 与 repository rulesets 都要求 GitHub Pro，API 均返回 403。转公开或升级套餐后可直接补上
+- 默认分支 `main`，分支保护已启用：只能经 PR 合入、至少 1 人 review、禁止强推、禁止删除分支
 - 功能与缺陷先开 issue，再用 `to-tickets` 拆成可执行的票
+- 仓库已转为公开，`reports/` 下的诊断留档随之可见
 
 ## 首次克隆
 
