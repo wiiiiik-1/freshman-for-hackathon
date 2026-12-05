@@ -4,7 +4,7 @@
 
 ### Issue tracker
 
-GitHub Issues in `wiiiiik-1/fresh-man-for-hackathon`, driven with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+GitHub Issues in `wiiiiik-1/freshman-for-hackathon`, driven with the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

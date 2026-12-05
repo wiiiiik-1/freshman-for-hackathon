@@ -10,7 +10,7 @@ The skills speak in terms of five canonical triage roles. This file maps those r
 | `ready-for-human`          | `ready-for-human`    | Requires human implementation            |
 | `wontfix`                  | `wontfix`            | Will not be actioned                     |
 
-All five labels exist in `wiiiiik-1/fresh-man-for-hackathon`. `wontfix` is GitHub's stock label (it already carried the same name with the description "This will not be worked on"); the other four were created during setup.
+All five labels exist in `wiiiiik-1/freshman-for-hackathon`. `wontfix` is GitHub's stock label (it already carried the same name with the description "This will not be worked on"); the other four were created during setup.
 
 When a skill mentions a role (e.g. "apply the AFK-ready triage label"), use the corresponding label string from this table.
 
