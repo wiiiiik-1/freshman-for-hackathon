@@ -1,0 +1,18 @@
+# ACL 诊断：自动生成的回滚脚本，可随时重建
+acl-backup-*.ps1
+
+# 沙箱不允许移动/删除授权之前就已存在的文件，根目录留原件，副本在 reports/
+/acl-report-*.jsonl
+/acl-backup-*.json
+
+# Windows
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
+
+# 运行时产物
+.tmp/
+.venv/
+__pycache__/
+node_modules/
